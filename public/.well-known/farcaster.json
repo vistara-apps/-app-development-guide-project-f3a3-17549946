@@ -10,14 +10,14 @@
     "subtitle": "Built with Zara",
     "description": "KeyChat is a Base Mini App built with Zara.",
     "iconUrl": "https://0co.to/images/zara-2.png",
-    "homeUrl": "https://f3a3bb58-c90f-4f29-87bd-076dc5173414.vistara.dev",
-    "splashImageUrl": "https://dummyimage.com/200x200/0a0b0d/ffffff.png&text=Splash",
+    "homeUrl": "https://f3a3bb58c90f4f2987bd076dc5173414-htiw-6mm4omy27-vistara.vercel.app",
+    "splashImageUrl": "https://f3a3bb58c90f4f2987bd076dc5173414-htiw-6mm4omy27-vistara.vercel.app/splash.png",
     "splashBackgroundColor": "#000000",
-    "heroImageUrl": "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=Hero",
+    "heroImageUrl": "https://f3a3bb58c90f4f2987bd076dc5173414-htiw-6mm4omy27-vistara.vercel.app/image.png",
     "tagline": "KeyChat",
     "screenshotUrls": [
-      "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=Shot1",
-      "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=Shot2"
+      "https://f3a3bb58c90f4f2987bd076dc5173414-htiw-6mm4omy27-vistara.vercel.app/screenshot.png",
+      "https://f3a3bb58c90f4f2987bd076dc5173414-htiw-6mm4omy27-vistara.vercel.app/screenshot.png"
     ],
     "primaryCategory": "social",
     "tags": [
@@ -25,6 +25,6 @@
       "miniapp",
       "onchainkit"
     ],
-    "webhookUrl": "https://f3a3bb58-c90f-4f29-87bd-076dc5173414.vistara.dev/api/webhook"
+    "webhookUrl": "https://f3a3bb58c90f4f2987bd076dc5173414-htiw-6mm4omy27-vistara.vercel.app/api/webhook"
   }
 }
