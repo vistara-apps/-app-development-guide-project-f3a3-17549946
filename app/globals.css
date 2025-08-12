@@ -9,56 +9,66 @@
     --bg: 214 50% 98%;
     --surface: 0 0% 100%;
     --text: 220 28% 31%;
+    --muted: 220 14% 71%;
     --border: 220 13% 91%;
-    --muted: 220 14% 96%;
+  }
+  
+  * {
+    @apply border-border;
   }
   
   body {
     @apply bg-bg text-text;
-    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-feature-settings: "rlig" 1, "calt" 1;
   }
 }
 
 @layer components {
   .btn-primary {
-    @apply bg-primary hover:bg-primary/90 text-white px-4 py-2 rounded-md transition-colors font-semibold;
+    @apply bg-primary hover:bg-primary/90 text-white px-4 py-3 rounded-md transition-all duration-250 font-semibold shadow-sm hover:shadow-md;
   }
   
   .btn-secondary {
-    @apply bg-surface border border-border hover:bg-muted text-text px-4 py-2 rounded-md transition-colors;
+    @apply bg-surface hover:bg-muted/20 text-text border border-border px-4 py-3 rounded-md transition-all duration-250 font-semibold;
   }
   
   .card {
     @apply bg-surface border border-border rounded-lg p-6 shadow-card;
   }
   
-  .card-hover {
-    @apply bg-surface border border-border rounded-lg p-6 shadow-card hover:shadow-modal transition-all cursor-pointer;
-  }
-  
   .input-field {
-    @apply bg-surface border border-border rounded-md px-3 py-2 text-text placeholder:text-text/60 focus:border-primary focus:outline-none transition-colors;
+    @apply bg-surface border border-border rounded-md px-3 py-2 text-text placeholder:text-muted focus:border-primary focus:outline-none transition-colors duration-150;
   }
   
-  .display-text {
-    @apply text-4xl font-bold;
+  .community-card {
+    @apply card hover:shadow-modal transition-all duration-250 cursor-pointer;
   }
   
-  .heading-text {
-    @apply text-2xl font-semibold;
+  .key-token {
+    @apply bg-gradient-to-br from-primary/10 to-accent/10 border border-primary/20 rounded-lg p-4 transition-all duration-250;
   }
   
-  .body-text {
-    @apply text-base font-normal leading-7;
+  .key-token.owned {
+    @apply from-accent/20 to-primary/20 border-accent/30;
   }
 }
 
 @keyframes fadeIn {
-  from { opacity: 0; }
-  to { opacity: 1; }
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
 }
 
 @keyframes slideUp {
-  from { transform: translateY(10px); opacity: 0; }
-  to { transform: translateY(0); opacity: 1; }
+  from {
+    transform: translateY(10px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
 }
