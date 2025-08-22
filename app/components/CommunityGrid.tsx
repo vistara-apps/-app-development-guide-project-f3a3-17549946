@@ -1,4 +1,3 @@
-
 'use client'
 
 import { useState, useEffect } from 'react'
@@ -86,10 +85,10 @@ export function CommunityGrid({ onSelectCommunity }: CommunityGridProps) {
 
   if (loading) {
     return (
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6">
         {[...Array(4)].map((_, i) => (
           <div key={i} className="card animate-pulse">
-            <div className="h-32 bg-border rounded-md mb-4"></div>
+            <div className="h-24 sm:h-32 bg-border rounded-md mb-4"></div>
             <div className="h-4 bg-border rounded mb-2"></div>
             <div className="h-3 bg-border rounded mb-4"></div>
             <div className="flex justify-between">
@@ -104,10 +103,10 @@ export function CommunityGrid({ onSelectCommunity }: CommunityGridProps) {
 
   return (
     <div>
-      <div className="flex justify-between items-center mb-6">
-        <h2 className="text-heading text-text">Featured Communities</h2>
-        <div className="flex gap-2">
-          <select className="input-field text-sm">
+      <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-3 mb-4 sm:mb-6">
+        <h2 className="text-xl sm:text-2xl font-bold text-text">Featured Communities</h2>
+        <div className="w-full sm:w-auto">
+          <select className="input-field text-sm w-full sm:w-auto">
             <option>Most Popular</option>
             <option>Newest</option>
             <option>Highest Revenue</option>
@@ -116,7 +115,7 @@ export function CommunityGrid({ onSelectCommunity }: CommunityGridProps) {
         </div>
       </div>
       
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6">
         {communities.map((community) => (
           <CommunityCard
             key={community.id}

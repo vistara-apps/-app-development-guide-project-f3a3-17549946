@@ -25,19 +25,19 @@
 
 @layer components {
   .btn-primary {
-    @apply bg-primary hover:bg-primary/90 text-white px-4 py-3 rounded-md transition-all duration-250 font-semibold shadow-sm hover:shadow-md;
+    @apply bg-primary hover:bg-primary/90 text-white px-3 py-2 sm:px-4 sm:py-3 rounded-md transition-all duration-250 font-semibold shadow-sm hover:shadow-md focus:outline-none focus:ring-2 focus:ring-primary/50 focus:ring-offset-2;
   }
   
   .btn-secondary {
-    @apply bg-surface hover:bg-muted/20 text-text border border-border px-4 py-3 rounded-md transition-all duration-250 font-semibold;
+    @apply bg-surface hover:bg-muted/20 text-text border border-border px-3 py-2 sm:px-4 sm:py-3 rounded-md transition-all duration-250 font-semibold focus:outline-none focus:ring-2 focus:ring-border focus:ring-offset-2;
   }
   
   .card {
-    @apply bg-surface border border-border rounded-lg p-6 shadow-card;
+    @apply bg-surface border border-border rounded-lg p-4 sm:p-6 shadow-card;
   }
   
   .input-field {
-    @apply bg-surface border border-border rounded-md px-3 py-2 text-text placeholder:text-muted focus:border-primary focus:outline-none transition-colors duration-150;
+    @apply bg-surface border border-border rounded-md px-3 py-2 text-text placeholder:text-muted focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/30 transition-colors duration-150;
   }
   
   .community-card {
@@ -45,11 +45,26 @@
   }
   
   .key-token {
-    @apply bg-gradient-to-br from-primary/10 to-accent/10 border border-primary/20 rounded-lg p-4 transition-all duration-250;
+    @apply bg-gradient-to-br from-primary/10 to-accent/10 border border-primary/20 rounded-lg p-3 sm:p-4 transition-all duration-250;
   }
   
   .key-token.owned {
     @apply from-accent/20 to-primary/20 border-accent/30;
+  }
+  
+  /* Responsive container */
+  .container-responsive {
+    @apply w-full mx-auto px-4 sm:px-6 lg:px-8;
+  }
+  
+  /* Focus styles for accessibility */
+  .focus-visible {
+    @apply focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2;
+  }
+  
+  /* Mobile menu button */
+  .mobile-menu-btn {
+    @apply md:hidden p-2 rounded-md text-text hover:bg-bg transition-colors focus:outline-none focus:ring-2 focus:ring-primary/50;
   }
 }
 
@@ -71,4 +86,50 @@
     transform: translateY(0);
     opacity: 1;
   }
+}
+
+@keyframes slideInRight {
+  from {
+    transform: translateX(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes slideInLeft {
+  from {
+    transform: translateX(-20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes pulse {
+  0% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.7;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+.animate-slide-in-right {
+  animation: slideInRight 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.animate-slide-in-left {
+  animation: slideInLeft 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.animate-pulse-subtle {
+  animation: pulse 2s infinite ease-in-out;
 }
